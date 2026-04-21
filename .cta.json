@@ -1,0 +1,29 @@
+{
+  "projectName": "shadcn-admin-app",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {},
+  "envVarValues": {},
+  "git": false,
+  "install": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "nitro",
+    "ai",
+    "compiler",
+    "form",
+    "mcp",
+    "shadcn",
+    "t3env",
+    "table",
+    "store",
+    "storybook",
+    "resume"
+  ]
+}
